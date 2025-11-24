@@ -1,0 +1,59 @@
+.admin-dashboard {
+    padding: 1rem;
+    font-family: sans-serif;
+}
+
+.form-section {
+    margin-bottom: 2rem;
+}
+
+.form-inline {
+    display: flex;
+    color: sienna;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.list {
+    list-style: none;
+    padding: 0;
+}
+
+.list li {
+    display: flex;
+    color: black;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.5rem 0;
+}
+
+.action-buttons button {
+    margin-left: 0.5rem;
+}
+
+.submit-btn {
+    grid-column: span 2;
+}
+
+select {
+    color: black;
+    /* Text color inside the dropdown */
+    background-color: white;
+    /* Optional: background of the dropdown */
+    font-weight: bold;
+    /* Optional: make it stand out */
+}
+
+select option {
+    color: black;
+    /* Text color of each option */
+    background-color: white;
+    /* Avoid default blue or gray backgrounds */
+}

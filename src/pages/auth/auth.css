@@ -1,0 +1,136 @@
+.auth-container {
+    height: 100vh;
+    width: 100%;
+    position: relative;
+    background: linear-gradient(135deg, var(--body), var(--light));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px;
+}
+
+.auth-container .auth-wrapper form {
+    width: 400px;
+    background: var(--body);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 15px;
+    border-radius: 10px;
+    transition: box-shadow 0.3s ease;
+}
+
+.auth-container .auth-wrapper form:hover {
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+.auth-container .auth-wrapper form .input-box {
+    width: 100%;
+}
+
+.auth-container .auth-wrapper form .input-box label {
+    font-size: 14px;
+    color: var(--primary);
+    font-weight: 500;
+}
+
+.auth-container .auth-wrapper form .input-box input {
+    margin-top: 5px;
+    padding: 10px 12px;
+    width: 100%;
+    border-radius: 6px;
+    background-color: var(--light);
+    border: 2px solid var(--light);
+    font-size: 14px;
+    transition: border-color 0.3s, background-color 0.3s;
+}
+
+.auth-container .auth-wrapper form .input-box input:focus {
+    outline: none;
+    border-color: var(--primary);
+    background-color: #fff;
+}
+
+.auth-container .auth-wrapper form .auth-link {
+    color: var(--primary);
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.auth-container .auth-wrapper form .auth-link:hover {
+    text-decoration: underline;
+    color: darken(var(--primary), 10%);
+}
+
+.auth-container .auth-wrapper form input[type='submit'] {
+    background: linear-gradient(135deg, var(--primary), #0056b3);
+    border: none;
+    font-size: 16px;
+    border-radius: 50px;
+    cursor: pointer;
+    margin-top: 10px;
+    padding: 10px 20px;
+    color: var(--body);
+    transition: background 0.3s, color 0.3s;
+}
+
+.auth-container .auth-wrapper form input[type='submit']:hover,
+.auth-container .auth-wrapper form input[type='submit'].outline:hover {
+    background: transparent;
+    color: var(--primary);
+    border: 2px solid var(--primary);
+}
+
+.auth-container .auth-wrapper form input[type='submit']:active {
+    transform: scale(0.98);
+}
+
+.auth-container .auth-wrapper form input[type='submit'].loading {
+    pointer-events: none;
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+.auth-container .auth-wrapper form input[type='submit'].outline {
+    background: transparent;
+    border: 2px solid var(--primary);
+    color: var(--primary);
+}
+
+.auth-container .auth-wrapper form small {
+    color: #ff0000;
+    font-size: 13px;
+}
+
+.auth-container .auth-wrapper form .msg {
+    width: 100%;
+    text-align: center;
+    font-size: 13px;
+    color: var(--primary);
+}
+
+.auth-container .auth-wrapper form p {
+    padding: 7px 15px;
+    font-size: 13px;
+    background-color: rgba(255, 0, 0, 0.1);
+    color: rgb(187, 0, 0);
+    width: 100%;
+    border-radius: 5px;
+    text-align: center;
+}
+
+@media all and (max-width: 768px) {
+    .auth-container .auth-wrapper {
+        max-width: 450px;
+    }
+    .auth-container .auth-wrapper > div {
+        width: 0%;
+        display: none;
+    }
+    .auth-container .auth-wrapper form {
+        width: 100%;
+    }
+}

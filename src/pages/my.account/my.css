@@ -1,0 +1,134 @@
+/* Profile Card */
+.profile-card {
+    background: #f8f8f8;
+    padding: 24px 32px;
+    margin: 32px auto 16px auto;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+    max-width: 600px;
+    text-align: center;
+}
+
+.profile-card h3 {
+    font-size: 1.6rem;
+    color: #ff8400;
+    margin-bottom: 0;
+}
+
+.profile-card span {
+    font-size: 1rem;
+    color: #333;
+}
+
+/* Orders List */
+.orders {
+    max-width: 800px;
+    margin: 0 auto 32px auto;
+    padding: 0 16px;
+}
+
+.orders h2 {
+    font-size: 1.3rem;
+    color: #ff8400;
+    margin-bottom: 16px;
+    text-align: left;
+}
+
+/* Individual Order */
+.order {
+    background: #fff;
+    border: 1px solid #eee;
+    border-radius: 10px;
+    margin-bottom: 24px;
+    padding: 20px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+}
+
+.order > div {
+    margin-bottom: 10px;
+}
+
+.order .items {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-bottom: 10px;
+}
+
+.order .items > div {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #f6f6f6;
+    border-radius: 6px;
+    padding: 8px 12px;
+}
+
+.order .items img {
+    width: 48px;
+    height: 48px;
+    object-fit: cover;
+    border-radius: 4px;
+    border: 1px solid #ddd;
+}
+
+.order .items div > div {
+    display: flex;
+    flex-direction: column;
+    font-size: 0.95rem;
+}
+
+.order .items div > div > div:first-child {
+    font-weight: 500;
+    color: #ff8400;
+}
+
+.order .items div > div > div:last-child {
+    color: #333;
+    font-size: 0.9rem;
+}
+
+/* Order Details */
+.order > div:not(.items) {
+    font-size: 1rem;
+    color: #333;
+}
+
+.order-status {
+    font-weight: bold;
+    color: #e74c3c;
+}
+
+/* Cancel Button */
+.order button {
+    background: #e74c3c;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    padding: 8px 18px;
+    font-size: 1rem;
+    cursor: pointer;
+    margin-top: 8px;
+    transition: background 0.2s;
+}
+
+.order button:disabled {
+    background: #aaa;
+    cursor: not-allowed;
+}
+
+.order button:hover:not(:disabled) {
+    background: #c0392b;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .profile-card, .orders {
+        max-width: 100%;
+        padding: 0 8px;
+    }
+    .order .items {
+        flex-direction: column;
+        gap: 8px;
+    }
+}

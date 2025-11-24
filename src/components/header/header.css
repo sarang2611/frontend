@@ -1,0 +1,109 @@
+/* header.css - Vibrant Light Theme */
+
+.app-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.75rem 1.5rem;
+    background-color: #fff8f0; /* Light peach */
+    color: #333;
+    border-bottom: 2px solid #ffd6a5; /* Soft orange */
+    position: relative;
+    z-index: 1000;
+}
+
+.logo-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.logo-wrapper i {
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: #ff9f1c; /* Vibrant orange */
+}
+
+.search {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    flex: 1;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+.search input[type="search"] {
+    width: 100%;
+    padding: 0.5rem 0.75rem;
+    border: 1px solid #ffbf69;
+    border-radius: 4px;
+    font-size: 1rem;
+    background-color: #fff;
+    color: #333;
+}
+
+.search i {
+    font-size: 1.2rem;
+    cursor: pointer;
+    color: #ff9f1c;
+}
+
+.nav-open,
+.nav-close {
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+    margin: 0;
+    padding: 0;
+    transition: all 0.3s ease-in-out;
+}
+
+.nav-close {
+    display: none;
+}
+
+.nav-open {
+    display: flex;
+    flex-direction: row;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.nav-link:hover {
+    color: #ff6f61; /* Coral red */
+}
+
+.app-header.bottom {
+    display: none;
+    padding: 0.5rem 1.5rem;
+    background-color: #fff0f5; /* Light pink */
+    border-top: 1px solid #ffd6a5;
+}
+
+@media screen and (max-width: 768px) {
+    .nav-open {
+        flex-direction: column;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        background-color: #fff8f0;
+        width: 100%;
+        padding: 1rem;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .app-header.bottom {
+        display: flex;
+        justify-content: center;
+    }
+
+    .search {
+        max-width: 100%;
+    }
+}

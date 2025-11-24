@@ -1,0 +1,193 @@
+/* ================================
+   Animations
+================================ */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateX(-30px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+}
+
+/* ================================
+   Container Enhancements
+================================ */
+.admin-container {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 30px;
+  background: linear-gradient(to right, #fdfbfb, #ebedee);
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+/* ================================
+   Headings
+================================ */
+.admin-container h2,
+.admin-container h3 {
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 20px;
+  animation: slideIn 0.6s ease-in-out;
+}
+
+/* ================================
+   Form Styling
+================================ */
+.admin-form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+  margin-bottom: 30px;
+  animation: fadeIn 1s ease-in-out;
+}
+
+.admin-form input {
+  padding: 12px;
+  font-size: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.admin-form input:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.3);
+  outline: none;
+}
+
+.admin-form button {
+  grid-column: span 2;
+  padding: 12px;
+  font-size: 16px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  animation: fadeIn 1.2s ease-in-out;
+}
+
+.admin-form button:hover {
+  background-color: #0056b3;
+  transform: scale(1.02);
+}
+
+.admin-form button[type="button"] {
+  background-color: #6c757d;
+}
+
+.admin-form button[type="button"]:hover {
+  background-color: #5a6268;
+}
+
+/* ================================
+   Message Styling
+================================ */
+.admin-message {
+  text-align: center;
+  font-weight: bold;
+  color: #28a745;
+  margin-bottom: 20px;
+  animation: pulse 1.5s infinite;
+}
+
+/* ================================
+   Table Styling
+================================ */
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  overflow-x: auto;
+  animation: fadeIn 1s ease-in-out;
+}
+
+.admin-table th,
+.admin-table td {
+  padding: 12px;
+  border: 1px solid #ddd;
+  text-align: center;
+  transition: background-color 0.3s ease;
+}
+
+.admin-table th {
+  background-color: #343a40;
+  color: white;
+}
+
+.admin-table tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+.admin-table img {
+  max-width: 60px;
+  border-radius: 4px;
+  transition: transform 0.3s ease;
+}
+
+.admin-table img:hover {
+  transform: scale(1.1);
+}
+
+/* ================================
+   Action Buttons
+================================ */
+.admin-table button {
+  margin: 0 4px;
+  padding: 6px 12px;
+  font-size: 14px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.admin-table button:first-child {
+  background-color: #17a2b8;
+  color: white;
+}
+
+.admin-table button:last-child {
+  background-color: #dc3545;
+  color: white;
+}
+
+.admin-table button:hover {
+  opacity: 0.85;
+  transform: scale(1.05);
+}
+
+
+
+
+@media (max-width: 768px) {
+  .admin-form {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-form button {
+    grid-column: span 1;
+    font-size: 14px;
+  }
+
+  .admin-table th,
+  .admin-table td {
+    font-size: 14px;
+    padding: 8px;
+  }
+
+  .admin-container {
+    padding: 20px;
+  }
+}

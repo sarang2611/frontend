@@ -1,0 +1,104 @@
+/* footer.css - Vibrant Light Theme */
+
+footer {
+    background-color: #fff8f0; /* Light peach */
+    color: #333;
+    padding: 3rem 2rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    border-top: 2px solid #ffd6a5;
+}
+
+footer h1 {
+    font-size: 1.5rem;
+    color: #ff6f61; /* Coral red */
+    margin-bottom: 0.5rem;
+}
+
+footer p {
+    font-size: 1rem;
+    color: #555;
+    margin-bottom: 0.75rem;
+}
+
+footer input[type="text"] {
+    padding: 0.5rem;
+    border: 1px solid #ffbf69;
+    border-radius: 4px;
+    width: 100%;
+    margin-bottom: 0.5rem;
+    background-color: #fff;
+    color: #333;
+}
+
+footer button {
+    background-color: #ff9f1c; /* Vibrant orange */
+    color: #fff;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+footer button:hover {
+    background-color: #ff6f61;
+}
+
+footer i {
+    margin-right: 0.5rem;
+    color: #ff9f1c;
+}
+
+footer a {
+    color: #ff6f61;
+    text-decoration: none;
+    margin-right: 0.5rem;
+}
+
+footer a:hover {
+    color: #ff9f1c;
+}
+
+/* Chatbot Toggle */
+.chatbot-toggle {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.chatbot-icon {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    background-color: #ff9f1c;
+    color: #fff;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1rem;
+    margin-top: 1rem;
+}
+
+.chatbot-icon:hover {
+    background-color: #ff6f61;
+}
+
+.chatbot-popup {
+    margin-top: 1rem;
+    width: 100%;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+    footer {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .chatbot-toggle {
+        align-items: center;
+    }
+}

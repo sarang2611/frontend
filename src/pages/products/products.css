@@ -1,0 +1,123 @@
+/* Category Wrapper */
+.category-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+.category-wrapper::-webkit-scrollbar {
+    display: none;
+}
+
+.category-list {
+    padding: 10vh 5% 15px;
+    display: flex;
+    gap: 16px;
+    flex-wrap: nowrap;
+    min-width: 100%;
+}
+
+.category {
+    padding: 6px 12px;
+    border: 1.5px solid var(--primary);
+    border-radius: 20px;
+    background-color: transparent;
+    color: var(--primary);
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    white-space: nowrap;
+    font-size: 14px;
+}
+
+.category.active {
+    background-color: var(--primary);
+    color: var(--body);
+}
+
+.category:not(.active):hover {
+    background-color: var(--light);
+}
+
+/* Products Container */
+.products-container {
+    min-height: 100vh;
+}
+
+.products-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+    padding: 20px 5%;
+}
+
+/* Product Box */
+.box {
+    flex: 1 1 220px;
+    max-width: 250px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 0 8px rgba(0, 123, 255, 0.15);
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    position: relative;
+    transition: background-color 0.3s ease;
+    cursor: pointer;
+}
+
+.box:hover {
+    background-color: var(--light);
+}
+
+.box .image {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 6px;
+    transition: transform 0.3s ease;
+}
+
+.box:hover .image {
+    transform: scale(1.02);
+}
+
+.box .name {
+    font-size: 16px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.box .description {
+    font-size: 13px;
+    color: #555;
+}
+
+.box .price {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background-color: var(--primary);
+    color: var(--body);
+    padding: 4px 8px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .category-list {
+        padding: 8vh 20px 10px;
+        gap: 10px;
+    }
+
+    .box {
+        flex: 1 1 100%;
+        max-width: 100%;
+    }
+
+    .box .image {
+        height: 160px;
+    }
+}
